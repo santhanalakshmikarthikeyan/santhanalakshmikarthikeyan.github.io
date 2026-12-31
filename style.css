@@ -71,7 +71,9 @@ nav a[aria-current] { color: var(--ink); border-color: var(--gold); }
 
 /* Introduction */
 .hero-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 48px 88px; align-items: center; }
-h1 { font-size: clamp(2.3rem, 5.4vw, 3.9rem); font-weight: 600; letter-spacing: -.035em; line-height: 1.06; }
+.intro-top { display: flex; align-items: center; gap: 28px; }
+.intro-top img { flex: none; width: 148px; height: 148px; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--gold); }
+h1 { font-size: clamp(2.2rem, 4.6vw, 3.55rem); font-weight: 600; letter-spacing: -.035em; line-height: 1.06; }
 .role { margin-top: 14px; font-size: 1.3rem; font-weight: 600; color: var(--accent); }
 .headline { margin-top: 28px; max-width: 25em; font-size: clamp(1.3rem, 2.2vw, 1.55rem); line-height: 1.42; color: var(--ink); text-wrap: pretty; }
 .intro { margin-top: 16px; max-width: 36em; }
@@ -190,6 +192,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 }
 /* Phone */
 @media (max-width: 560px) {
+  .intro-top { flex-direction: column; align-items: flex-start; gap: 22px; }
+  .intro-top img { width: 124px; height: 124px; }
   .skills, .edu { grid-template-columns: 1fr; }
   .case > div { padding: 22px 20px 24px; }
 }
