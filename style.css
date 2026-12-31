@@ -33,8 +33,7 @@ section { padding-block: clamp(64px, 9vw, 108px); }
 
 /* Header */
 .top { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 1px solid var(--line); }
-.bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
-.brand { color: var(--ink); font-weight: 600; text-decoration: none; }
+.bar { display: flex; align-items: center; justify-content: flex-end; min-height: 64px; }
 nav { display: flex; gap: 28px; }
 nav a { color: var(--text); text-decoration: none; font-size: 1rem; padding-block: 8px; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
 nav a:hover { color: var(--ink); border-color: var(--line); }
